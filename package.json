@@ -1,0 +1,17 @@
+{
+  "name": "sightline",
+  "version": "1.0.0",
+  "description": "Computer-use agent that only sees the screen, built on QVAC VisionPsy2",
+  "main": "index.js",
+  "scripts": {
+    "serve": "./tools/serve.sh",
+    "check": "node checker/check.mjs",
+    "results": "node scripts/results.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.66.1"
+  }
+}
